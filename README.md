@@ -3,7 +3,7 @@
 Landing oficial de **GRAFITO**, un cuaderno local para Windows: notas, bases de datos con 11 vistas y un lienzo infinito para archivos e ideas. Sin cuentas, sin nube y sin telemetría.
 
 - **Web en vivo:** https://grafito-a94j.netlify.app
-- **Descargar GRAFITO (Windows):** https://grafito-a94j.netlify.app/downloads/GRAFITO-Setup-1.0.0-x64.exe
+- **Descargar GRAFITO (Windows):** https://github.com/pureform132/grafito-web/releases/download/v1.0.0/GRAFITO-Setup-1.0.0-x64.exe
 - **Creador:** Cesar D. Ciprian · Pureform
 
 ## Qué hay aquí
