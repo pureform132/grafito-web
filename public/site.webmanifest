@@ -1,0 +1,20 @@
+{
+  "name": "GRAFITO",
+  "short_name": "GRAFITO",
+  "description": "Cuaderno local para Windows: notas, bases de datos y lienzo infinito. Sin cuentas, sin nube.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#1c1b18",
+  "icons": [
+    {
+      "src": "assets/grafito-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

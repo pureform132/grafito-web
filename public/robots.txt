@@ -1,0 +1,5 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://grafito-a94j.netlify.app/sitemap.xml
+
